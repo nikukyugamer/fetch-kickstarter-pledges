@@ -233,15 +233,15 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@fast-csv/format@5.0.8":
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/@fast-csv/format/-/format-5.0.8.tgz#a9060bf1122220f7dd66300c177e32d329e1a548"
-  integrity sha512-ipZW+PF3T/28gpHMkgy1j24aQO3ZHCai5LzxotrECw7csd0+6GAA24q7zS6fqeQMzHsCNDyzAE1AdXodqn5Gzw==
+"@fast-csv/format@6.1.1":
+  version "6.1.1"
+  resolved "https://registry.yarnpkg.com/@fast-csv/format/-/format-6.1.1.tgz#374778e5c78a97345bbc50ce9b581cf16d865968"
+  integrity sha512-mQlvXz2IBCJ3vGfyRwablRKnKpk2QBaemxkAQ/Uw5eduFfL325aqTIxMd1cjElojVxAaev9DcXc4finmfoXGeQ==
 
-"@fast-csv/parse@5.0.8":
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/@fast-csv/parse/-/parse-5.0.8.tgz#2908f10500d5fe7daf0e15227153b52e39cd165e"
-  integrity sha512-i2R1TWa2tgRn9YEsNplzdCv0z8J1O85nUIqPdAQtQOheZ+Pw/3AhekI27Yp095r7qSJK0l8KwphK8WzB3aCtog==
+"@fast-csv/parse@6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fast-csv/parse/-/parse-6.0.0.tgz#384aff4ef2c8fd7f76551d484df110ba8ffc0ddb"
+  integrity sha512-WefpEMfY81/rbD7RyR/CrevcSzGlhMGW22O8eoZz92p6gdUsWHzimJic602c2BuqPXadYTp4VBM2TyFTcpUkbQ==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
@@ -1653,12 +1653,12 @@ esutils@^2.0.2:
   integrity sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==
 
 fast-csv@>=4.3.6:
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/fast-csv/-/fast-csv-5.0.8.tgz#3312ab77de8e567187a987efc2555157fd5aa5c6"
-  integrity sha512-t4rZ2aIpthLq8gnwY9N28CdWZcH0KUDBNL2R5BcdDUdks0uCD8dSHT3IMQq1LAwucASGfQ36TR3P5AZ7AWsCDQ==
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/fast-csv/-/fast-csv-6.2.0.tgz#d380ff5b74c2c9a8ad1c4f8cb424f235f96e6c52"
+  integrity sha512-tJdpq5IkomyMnujs809K/X/AcDc9fNH4hiMvA5MhlYhDzsVWRd1xT4ISMgDTDa38kUrjKPhrw40b7G6PONnC2Q==
   dependencies:
-    "@fast-csv/format" "5.0.8"
-    "@fast-csv/parse" "5.0.8"
+    "@fast-csv/format" "6.1.1"
+    "@fast-csv/parse" "6.0.0"
 
 fast-deep-equal@^3.1.1, fast-deep-equal@^3.1.3:
   version "3.1.3"
